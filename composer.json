@@ -1,0 +1,70 @@
+{
+    "name": "xoopsmodules/toolshed",
+    "description": "The module of the XOOPS 4.0 guide Getting Started",
+    "type": "xoops-module",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": "^8.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.0",
+        "xoops/xmf": "^2.0@alpha",
+        "friendsofphp/php-cs-fixer": "^3.64",
+        "phpstan/extension-installer": "^1.4",
+        "phpstan/phpstan": "^2.0",
+        "phpstan/phpstan-deprecation-rules": "^2.0",
+        "phpstan/phpstan-strict-rules": "^2.0",
+        "rector/rector": "^2.0",
+        "xoops/rector-xoops": "^1.0@alpha"
+    },
+    "autoload": {
+        "psr-4": {
+            "XoopsModules\\Toolshed\\": "src/"
+        }
+    },
+    "homepage": "https://xoops.org",
+    "support": {
+        "issues": "https://github.com/XoopsModules/toolshed/issues",
+        "source": "https://github.com/XoopsModules/toolshed"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "XoopsModules\\Toolshed\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "phpstan/extension-installer": true
+        }
+    },
+    "scripts": {
+        "analyse": "phpstan analyse --memory-limit=512M",
+        "analyse:baseline": [
+            "@php .xoops-ci/check.php baseline",
+            "phpstan analyse --configuration=phpstan.neon.dist --generate-baseline=phpstan-baseline.neon --memory-limit=512M --allow-empty-baseline",
+            "phpstan analyse --configuration=phpstan-tests.neon.dist --generate-baseline=phpstan-tests-baseline.neon --memory-limit=512M --allow-empty-baseline"
+        ],
+        "cs:check": "php-cs-fixer fix --dry-run --diff",
+        "cs:fix": "php-cs-fixer fix",
+        "rector": "rector process --dry-run",
+        "rector:fix": "rector process",
+        "test": "phpunit",
+        "qa": [
+            "@lint",
+            "@check:module",
+            "@cs:check",
+            "@analyse",
+            "@analyse:tests",
+            "@rector",
+            "@test:unit"
+        ],
+        "test:unit": "phpunit --testsuite Unit",
+        "test:integration": "@php .xoops-ci/integration.php",
+        "test:coverage": "phpunit --coverage-clover=.build/coverage/clover.xml",
+        "analyse:tests": "phpstan analyse --configuration=phpstan-tests.neon.dist --memory-limit=512M",
+        "lint": "@php .xoops-ci/check.php lint",
+        "check:module": "@php .xoops-ci/check.php module",
+        "test:integration:suite": "phpunit --testsuite Integration --fail-on-skipped --fail-on-empty-test-suite"
+    }
+}
