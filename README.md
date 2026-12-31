@@ -44,7 +44,7 @@ The address is `modules/toolshed/api.php`. Everybody may read. To change somethi
 
 | Request | Body | Result |
 |---|---|---|
-| `GET api.php` | | All tools |
+| `GET api.php` | | The first 200 tools by name |
 | `GET api.php?id=1` | | One tool |
 | `POST api.php` | `{"name": "Hedge trimmer"}` | Offers a tool |
 | `PUT api.php?id=1` | `{"mine": true}` | Borrows the tool, `false` gives it back |
