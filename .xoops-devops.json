@@ -17,7 +17,7 @@
         ".php-cs-fixer.dist.php": "938e2f03b725d5a9ed9fcee1ac3686fc8f0d012564fcbaa14ec4597aa6759fb2",
         "phpstan-bootstrap.php": "085268bdb44e4baa94732ae9547ecefde7cdde63873732d26124b78508177b6c",
         "phpstan.neon.dist": "66ebeb6762c2e35eff35da236b10cdd647ec7b994b1c2b6cd35b34dc9faac924",
-        "phpunit.xml.dist": "26573fa12eb0abdc360cf9520d78f0bf194d7b41ad1a4193b5b66b506f68743f",
+        "phpunit.xml.dist": "2874063e616901ec8496171028862d07aa35fe52d7c816199e55477d3ec6b657",
         "rector.php": "9c8b95bfbd3d011b5b095d3bd1b7f32db04cd5f95f12cb6a6738dbb0ca9f5816",
         "stubs/xoops.stub": "7f6b0ee72b3bdfcc46887e8b25c9623881041a3cc392b36e023c78751349edeb",
         "tests/bootstrap.php": "6b062f1a9b453dab86d83b3e9fe71d9125adb6fa0d7b43be0022bd1b3454f24d",
