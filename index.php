@@ -8,6 +8,7 @@ use Xmf\Repository\EntityRepository;
 use Xmf\Repository\OptimisticLockException;
 use Xmf\Request;
 use XoopsModules\Toolshed\LoanRefused;
+use XoopsModules\Toolshed\TellOtherModules;
 use XoopsModules\Toolshed\TellTheOwner;
 use XoopsModules\Toolshed\Tool;
 use XoopsModules\Toolshed\ToolBorrowed;
@@ -17,6 +18,7 @@ require __DIR__ . '/autoload.php';
 
 $listeners = new ListenerProvider();
 $listeners->addListener(ToolBorrowed::class, new TellTheOwner());
+$listeners->addListener(ToolBorrowed::class, new TellOtherModules());
 
 $tools   = new EntityRepository($xoops->db(), Tool::class, new EventBus($listeners));
 $visitor = $xoops->user();

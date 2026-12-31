@@ -13,6 +13,7 @@ use XoopsModules\Toolshed\Api\JsonOnly;
 use XoopsModules\Toolshed\Api\MembersOnly;
 use XoopsModules\Toolshed\Api\RefusalToResponse;
 use XoopsModules\Toolshed\Api\ToolApi;
+use XoopsModules\Toolshed\TellOtherModules;
 use XoopsModules\Toolshed\TellTheOwner;
 use XoopsModules\Toolshed\Tool;
 use XoopsModules\Toolshed\ToolBorrowed;
@@ -22,6 +23,7 @@ require __DIR__ . '/autoload.php';
 
 $listeners = new ListenerProvider();
 $listeners->addListener(ToolBorrowed::class, new TellTheOwner());
+$listeners->addListener(ToolBorrowed::class, new TellOtherModules());
 
 $tools    = new EntityRepository($xoops->db(), Tool::class, new EventBus($listeners));
 $memberId = $xoops->user()->id();
