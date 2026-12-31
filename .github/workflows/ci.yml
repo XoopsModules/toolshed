@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   qa:
-    uses: XoopsModules/module-devops/.github/workflows/module-ci.yml@v1
+    uses: XoopsModules/module-devops/.github/workflows/module-ci.yml@884ed62e011e5a365e984679e92b391c366f3029
     with:
       profile: '40x'
       matrix: '["8.4","8.5","8.6"]'

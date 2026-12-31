@@ -1,6 +1,6 @@
 {
     "module": "toolshed",
-    "workflowRef": "v1",
+    "workflowRef": "884ed62e011e5a365e984679e92b391c366f3029",
     "sonar": false,
     "namespace": "XoopsModules\\Toolshed",
     "managed": true,
@@ -30,8 +30,8 @@
         ".xoops-ci/check.php": "ef8c6fb78349d0ebd512f2800a49582803f27d2cc60da039b3ed7cf2f764e726",
         ".xoops-ci/integration.php": "181c35f018dd641c10dcc2a60419cb1f8dd52bfd9f626f6bc25baf10d867cae1",
         ".xoops-ci/requirements.php": "09520d3d87abd1f2b83bc2b9da40446bc7cc495a07c129678e24bb4e78db784e",
-        ".github/workflows/ci.yml": "91a479acdf13263e3370497be1a89ad67277d14c4584272c0fb2bb60f373d0e3",
-        ".github/workflows/release.yml": "aaa0b944af27886a31c2d0478a06403b5de7859e8a391974a4bcfdd4856d6710"
+        ".github/workflows/ci.yml": "a3b4d686e8171e3fd2035edf4126337963022c30c3109f622d8dddba3400b14e",
+        ".github/workflows/release.yml": "1ac10f45830fde98fb9a6e0fee6cd2a07859cf521d0e9df5c78e49b1ef337e2a"
     },
     "composer": {
         "/homepage": "718373e87da4fccb5ce233b6ad18cbfab2921fa1a652605077378cfa35d126bd",

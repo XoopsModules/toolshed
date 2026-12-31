@@ -6,4 +6,4 @@ permissions:
   contents: write
 jobs:
   release:
-    uses: XoopsModules/module-devops/.github/workflows/module-release.yml@v1
+    uses: XoopsModules/module-devops/.github/workflows/module-release.yml@884ed62e011e5a365e984679e92b391c366f3029
